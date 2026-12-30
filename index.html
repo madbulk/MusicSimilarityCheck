@@ -16,8 +16,6 @@
   <link rel="preconnect" href="https://www.googletagmanager.com">
   <link rel="preconnect" href="https://www.google-analytics.com">
   <link rel="preconnect" href="https://formspree.io">
-  <link rel="preconnect" href="https://buy.stripe.com">
-  <link rel="preconnect" href="https://www.paypal.com">
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css">
@@ -61,7 +59,7 @@
       <ul class="list-disc list-inside leading-relaxed space-y-1">
         <li><strong>Straightforward workflow.</strong> Upload → agree to terms → receive your letter.</li>
         <li><strong>Fast turnaround.</strong> Rush (24 hr) or Standard (48-72 hr) — you choose.</li>
-        <li><strong>Transparent pricing.</strong> $495 (Standard) or $990 (Rush). No surprises. If exceptional risks are identified, we'll discuss.</li>
+        <li><strong>Fixed fee.</strong> You get the quote before any work begins. No surprises. If exceptional risks are identified, we'll discuss.</li>
         <li><strong>Actionable guidance.</strong> When risk is flagged, you get musical changes advice to keep you on target and within deadlines.</li>
       </ul>
 
@@ -82,7 +80,7 @@
 <ol class="list-decimal list-inside leading-relaxed">
   <li>Upload your track (and an optional reference).</li>
 
-  <li>Choose Standard or Rush and make a secure payment to lock your review slot.</li>
+  <li>Choose Standard or Rush, receive your quote, and make a secure payment to lock your review slot.</li>
 
   <li>
     We <strong>musicologize</strong> it: a forensic musicologist runs a similarity
@@ -155,17 +153,25 @@
         </div>
 
 
-<!--  NEW — track title  -->
+<!--  reference track title (optional)  -->
 <div>
-  <label for="title" class="block font-medium mb-1">Track title</label>
-  <input type="text" id="title" name="title" required class="input">
+  <label for="ref-title" class="block font-medium mb-1">Reference track title (optional)</label>
+  <input type="text" id="ref-title" name="reference-title" class="input">
 </div>
 
-<!--  NEW — composer(s)  -->
+<!--  reference composer(s) (optional)  -->
 <div>
-  <label for="composer" class="block font-medium mb-1">Composer&nbsp;name(s)</label>
-  <input type="text" id="composer" name="composer" required class="input">
+  <label for="ref-composer" class="block font-medium mb-1">Reference composer&nbsp;name(s) (optional)</label>
+  <input type="text" id="ref-composer" name="reference-composer" class="input">
 </div>
+
+        <div>
+          <label for="turnaround" class="block font-medium mb-1">Turnaround</label>
+          <select id="turnaround" name="turnaround" class="input">
+            <option value="Standard (48-72 hr)">Standard (48-72 hr)</option>
+            <option value="Rush (24 hr)">Rush (24 hr)</option>
+          </select>
+        </div>
 
         <div>
           <label for="notes" class="block font-medium mb-1">Notes or concerns</label>
@@ -203,10 +209,6 @@
     Learn more about forensic musicology at
     <a href="https://musicologize.com/" class="link" target="_blank" rel="noopener">
       Musicologize.com
-    </a>
-    or explore AI-powered composer tools at
-    <a href="https://soundcomet.com/" class="link" target="_blank" rel="noopener">
-      SoundComet.com
     </a>.
   </p>
 </footer>
